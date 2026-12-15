@@ -3,10 +3,10 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="cards/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cards/header-light.svg"><img src="cards/header-dark.svg" alt="GONSETT: Fundador de casa cobalto · webs, apps y SaaS, de la idea al lanzamiento" width="100%"></picture>
 </p>
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cards/about-light.svg"><img src="cards/about-dark.svg" alt="Sobre mí, como un git log" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cards/about-light.svg"><img src="cards/about-dark.svg" alt="Sobre mí" width="100%"></picture>
 </p>
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="cards/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cards/stack-light.svg"><img src="cards/stack-dark.svg" alt="Stack: TypeScript, JavaScript, React, Next.js, Node.js, Python, Swift, Electron, Tailwind, Three.js, Postgres, Neon, Vercel, Cloudflare, Figma, Blender" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="cards/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cards/stack-light.svg"><img src="cards/stack-dark.svg" alt="Herramientas: TypeScript, JavaScript, React, Next.js, Node.js, Python, Swift, Electron, Tailwind, Three.js, Postgres, Neon, Vercel, Cloudflare, Figma, Blender" width="100%"></picture>
 </p>
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cards/stats-light.svg"><img src="cards/stats-dark.svg" alt="Números del último año" width="49%"></picture>
@@ -39,5 +39,5 @@
 <a href="mailto:quantumcoffee.contacto@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/link-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cards/link-email-light.svg"><img src="cards/link-email-dark.svg" alt="Email: Mail" width="49%"></picture></a>
 </p>
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cards/footer-light.svg"><img src="cards/footer-dark.svg" alt="git push origin main: Everything up-to-date" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cards/footer-light.svg"><img src="cards/footer-dark.svg" alt="Publicado: todo al día" width="100%"></picture>
 </p>
